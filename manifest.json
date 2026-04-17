@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Desenfoque de Contenedores",
+  "version": "1.0",
+  "description": "Desenfoca automáticamente los elementos con la clase _ak8n",
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
